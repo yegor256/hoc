@@ -39,7 +39,7 @@ GEM
     cucumber-query (16.4.0)
       cucumber-messages (>= 34.1, < 36)
     cucumber-tag-expressions (11.2.0)
-    diff-lcs (2.0.0)
+    diff-lcs (2.1.0)
     erb (6.0.7)
     ffi (1.17.4-arm64-darwin)
     ffi (1.17.4-x64-mingw-ucrt)
