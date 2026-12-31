@@ -5,7 +5,7 @@ source 'https://rubygems.org'
 gemspec
 
 gem 'cucumber', '~>12.0', require: false
-gem 'minitest', '~>5.23', require: false
+gem 'minitest', '~>6.0', require: false
 gem 'rake', '~>13.2', require: false
 gem 'rdoc', '~>8.0', require: false
 gem 'rubocop', '~>1.72', require: false

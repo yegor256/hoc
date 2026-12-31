@@ -40,6 +40,7 @@ GEM
       cucumber-messages (>= 34.1, < 36)
     cucumber-tag-expressions (11.2.0)
     diff-lcs (2.1.0)
+    drb (2.3.2)
     erb (6.1.0)
     ffi (1.17.4-arm64-darwin)
     ffi (1.17.4-x64-mingw-ucrt)
@@ -50,7 +51,9 @@ GEM
     logger (1.7.0)
     memoist3 (1.0.0)
     mini_mime (1.1.5)
-    minitest (5.27.0)
+    minitest (6.1.0)
+      drb (~> 2.0)
+      prism (>= 1.5, < 3)
     multi_test (2.0.0)
     parallel (2.3.1)
     parser (3.3.14.0)
@@ -126,7 +129,7 @@ PLATFORMS
 DEPENDENCIES
   cucumber (~> 12.0)
   hoc!
-  minitest (~> 5.23)
+  minitest (~> 6.0)
   rake (~> 13.2)
   rdoc (~> 8.0)
   rubocop (~> 1.72)
